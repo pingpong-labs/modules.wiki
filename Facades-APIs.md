@@ -79,7 +79,7 @@ Module::register();
 
 Boot all available modules.
 ```php
-Module:boot();
+Module::boot();
 ```
 
 Get all enabled modules as collection instance.
