@@ -11,3 +11,35 @@ php artisan module:make <module-name>
 ### Naming Convension
 
 Because we are autoloading the modules using `psr-4`, we storngly recomended using `StudlyCase` convension.
+
+### Folder Structure
+
+```
+app/
+bootstrap/
+vendor/
+Modules/
+|-- Blog
+  |-- Assets/
+  |-- Config/
+  |-- Console/
+  |-- Database/
+      |-- Migrations/
+      |-- Seeders/
+  |-- Entities/
+  |-- Http
+      |-- Controllers
+      |-- Filters
+      |-- Requests
+      |-- routes.php
+  |-- Providers/
+      |-- BlogServiceProvider.php
+  |-- Resources/
+      |-- lang/
+      |-- views/
+  |-- Repositories/
+  |-- Tests/
+  |-- composer.json
+  |-- module.json
+  |-- start.php
+```
