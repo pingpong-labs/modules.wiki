@@ -46,4 +46,16 @@ Laravel 5.
 php artisan publish:config pingpong/modules
 ```
 
-Done. Now, you are ready to create a module.
+### Autoloading
+
+By default controllers, entities or repositories not loaded automatically. You can autoload all that stuff using `psr-4`. For example :
+
+```json
+{
+    "autoload": {
+        "psr-4": {
+            "Modules\\": "Modules"
+        }
+    }
+}
+```
