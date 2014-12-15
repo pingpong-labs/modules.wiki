@@ -1,3 +1,9 @@
+### Publishing Configuration
+
+You can publish the configuration file by follow [this instruction](https://github.com/pingpong-labs/modules/wiki/Installation#setup)
+
+### The Available Options
+
 - `modules` - Used for save the generated modules.
 - `assets` - Used for save the modules's assets from each modules.
 - `migration` - Used for save the modules's migrations if you publish the modules's migrations.
