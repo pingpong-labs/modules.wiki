@@ -39,7 +39,7 @@ Next publish the package's configuration file by run :
 Laravel 4.*
 ```
 php artisan config:publish pingpong/modules
-``
+```
 
 Laravel 5.
 ```
