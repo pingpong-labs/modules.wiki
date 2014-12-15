@@ -6,7 +6,7 @@ To create a new module you can simply run :
 php artisan module:make <module-name>
 ```
 
-- `<module-name` - Required. The name of module will be created.
+- `<module-name>` - Required. The name of module will be created.
 
 ### Naming Convension
 
