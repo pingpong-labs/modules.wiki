@@ -34,4 +34,16 @@ Next add the following service provider in `app/config/app.php`.
 ),
 ```
 
+Next publish the package's configuration file by run :
+
+Laravel 4.*
+```
+php artisan config:publish pingpong/modules
+``
+
+Laravel 5.
+```
+php artisan publish:config pingpong/modules
+```
+
 Done. Now, you are ready to create a module.
