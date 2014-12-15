@@ -22,7 +22,7 @@ Module::scan();
 
 Find a specific module.
 ```php
-Module::find('name`);
+Module::find('name');
 // OR
 Module::get('name');
 ```
@@ -124,6 +124,19 @@ Get modules's assets path.
 Module::getAssetsPath();
 ```
 
+Get asset url from specific module.
+```php
+Module::asset('blog:img/logo.img');
+```
 
+Install the specified module by given module name.
+```php
+Module::install('pingpong-modules/hello');
+```
+
+Update dependencies for the specified module.
+```php
+Module::update('hello');
+```
 
 
