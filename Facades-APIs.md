@@ -22,7 +22,9 @@ Module::scan();
 
 Find a specific module.
 ```php
-Module::find('module-name`);
+Module::find('name`);
+// OR
+Module::get('name');
 ```
 
 Find a module, if there return the `Module` instance, otherwise throw `Pingpong\Modules\Exeptions\ModuleNotFoundException`.
@@ -41,7 +43,7 @@ Module::toCollection();
 ```
 
 Get modules by the status. 1 for active and 0 for not active.
-```
+```php
 Module::getByStatus(1);
 ```
 
@@ -59,3 +61,69 @@ Get all disabled modules.
 ```php
 Module::disabled();
 ```
+
+Get count of all modules.
+```php
+Module::count();
+```
+
+Get module path.
+```php
+Module::getPath();
+```
+
+Register the modules.
+```php
+Module::register();
+```
+
+Boot all available modules.
+```php
+Module:boot();
+```
+
+Get all enabled modules as collection instance.
+```php
+Module::collections();
+```
+
+Get module path from the specified module.
+```php
+Module::getModulePath('name');
+```
+
+Get assets path from the specified module.
+```php
+Module::getAssetPath('name');
+```
+
+Get config value from this package.
+```php
+Module::config('composer.vendor');
+```
+
+Get used storage path.
+```php
+Module::getUsedStoragePath();
+```
+
+Get used module for cli session.
+```php
+Module::getUsedNow();
+// OR
+Module::getUsed();
+```
+
+Set used module for cli session.
+```php
+Module::setUsed('name');
+```
+
+Get modules's assets path.
+```php
+Module::getAssetsPath();
+```
+
+
+
+
