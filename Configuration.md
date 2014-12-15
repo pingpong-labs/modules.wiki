@@ -9,7 +9,7 @@ You can publish the configuration file by follow [this instruction](https://gith
 - `migration` - Used for save the modules's migrations if you publish the modules's migrations.
 - `generator` - Used for generate modules folders.
 - `scan` - Used for allow to scan other folders.
-  - `enabled` - If true, the package will scan other paths. By default the value is `false`
+  - `enabled` - If `true`, the package will scan other paths. By default the value is `false`
   - `paths` - The list of path which can scanned automatically by the package.
 - `composer`
   - `vendor` - Composer vendor name.
