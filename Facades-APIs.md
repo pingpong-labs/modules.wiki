@@ -10,7 +10,7 @@ Get all cached modules.
 Module::getCached()
 ```
 
-Get ordered modules. The modules will order by `priority` key in `module.json` file.
+Get ordered modules. The modules will be ordered by the `priority` key in `module.json` file.
 ```php
 Module::getOrdered();
 ```
@@ -27,7 +27,7 @@ Module::find('name');
 Module::get('name');
 ```
 
-Find a module, if there return the `Module` instance, otherwise throw `Pingpong\Modules\Exeptions\ModuleNotFoundException`.
+Find a module, if there is one, return the `Module` instance, otherwise throw `Pingpong\Modules\Exeptions\ModuleNotFoundException`.
 ```php
 Module::findOrFail('module-name');
 ```
@@ -37,17 +37,17 @@ Get scanned paths.
 Module::getScanPaths();
 ```
 
-Get all module as collection instance.
+Get all modules as a collection instance.
 ```php
 Module::toCollection();
 ```
 
-Get modules by the status. 1 for active and 0 for not active.
+Get modules by the status. 1 for active and 0 for inactive.
 ```php
 Module::getByStatus(1);
 ```
 
-Check the specified module. If there will return `true`, otherwise `false`.
+Check the specified module. If it exists, will return `true`, otherwise `false`.
 ```php
 Module::has('blog');
 ```
