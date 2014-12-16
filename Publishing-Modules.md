@@ -4,7 +4,7 @@ Have you created a laravel modules? Yes, I've. Then, I want to publish my module
 
 ### Autoloading
 
-By default the `vendor` directory not not scanned automatically, you need to update the configuration file to allow that. Set `scan.enabled` value to `true`. For example :
+By default the `vendor` directory is not not scanned automatically, you need to update the configuration file to allow that. Set `scan.enabled` value to `true`. For example :
 
 ```php
 // file [laravel-app]/config/packages/pingpong/modules/paths.php
