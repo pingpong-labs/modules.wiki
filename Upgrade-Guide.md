@@ -65,9 +65,10 @@ return [
             'test' => 'Tests',
         ]
     ],
-``
+```
    
-   Here is a full new configuration file in version 1.2.0.
+Here is a full new configuration file in version 1.2.0.
+
 ```php
 
 return [
