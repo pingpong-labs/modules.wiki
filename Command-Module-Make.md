@@ -8,6 +8,18 @@ php artisan module:make <module-name>
 
 - `<module-name>` - Required. The name of module will be created.
 
+### Example
+
+Create a new module
+```
+php artisan module:make Blog
+```
+
+Create multiple modules
+```
+php artisan module:make Blog User Auth
+```
+
 ### Naming Convension
 
 Because we are autoloading the modules using `psr-4`, we storngly recomended using `StudlyCase` convension.
