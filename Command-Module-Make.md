@@ -22,7 +22,7 @@ php artisan module:make Blog User Auth
 
 ### Naming Convension
 
-Because we are autoloading the modules using `psr-4`, we storngly recomended using `StudlyCase` convension.
+Because we are autoloading the modules using `psr-4`, we strongly recommend using `StudlyCase` convension.
 
 ### Folder Structure
 
