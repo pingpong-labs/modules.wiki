@@ -68,8 +68,7 @@ return [
 ``
    
    Here is a full new configuration file in version 1.2.0.
-```
-<?php
+```php
 
 return [
 
