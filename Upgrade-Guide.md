@@ -1,4 +1,4 @@
-### From 1.1.* to 1.2.*
+### From 1.1.* to 1.2.0
 
 - New configuration file. This breaking change affected if you publish the configuration file from this package. To fix this issue, create new config file called `config.php` in your `app/config/packages/pingpong/modules/` directory. Next move the array contents from `paths.php` file to `paths` array in new configuration file. Your config file will looks like this :
 
