@@ -1,27 +1,161 @@
-### The Available Artisan Commands
+Create new module.
+
+  ```
+  php artisan module:make blog
+  ```
+
+Use the specified module. Please see [#26](https://github.com/pingpong-labs/modules/pull/26).
+
+```php
+php artisan module:use blog
+```
+
+Show all modules in command line.
 
 ```
-module:command              Generate new Artisan command for the specified module.
-module:controller           Generate new restful controller for the specified module.
-module:disable              Disable the specified module.
-module:enable               Enable the specified module.
-module:filter-make          Generate new filter for the specified module.
-module:install              Install the specified module by given github repo name (username/reponame).
-module:list                 Show list of all modules.
-module:make                 Generate new module.
-module:migrate              Migrate the migrations from the specified module or from all modules.
-module:migrate-refresh      Rollback & re-migrate the modules migrations.
-module:migrate-reset        Reset the modules migrations.
-module:migrate-rollback     Rollback the modules migrations.
-module:migration            Generate a new migration for the specified module.
-module:model                Generate new model for the specified module.
-module:provider             Generate a new service provider for the specified module.
-module:publish              Publish assets from the specified module or from all modules.
-module:publish-migration    Publish a module's migrations to the application
-module:route-provider       Generate a new route service provider for the specified module.
-module:seed                 Run database seeder from the specified module or from all modules.
-module:seed-make            Generate new seeder for the specified module.
-module:setup                Setting up modules folders for first use.
-module:update               Update dependencies for the specified module or for all modules.
-module:use                  Use the specified module.
+php artisan module:list
+```
+  
+Create new command for the specified module.
+  
+  ```
+  php artisan module:command CustomCommand blog
+
+  php artisan module:command CustomCommand blog --command=custom:command
+
+  php artisan module:command CustomCommand blog --namespace=Modules\Blog\Commands
+  ```
+  
+Create new migration for the specified module.
+
+  ```
+  php artisan module:migration blog create_users_table
+
+  php artisan module:migration blog create_users_table --fields="username:string, password:string"
+
+  php artisan module:migration blog add_email_to_users_table --fields="email:string:unique"
+
+  php artisan module:migration blog remove_email_from_users_table --fields="email:string:unique"
+
+  php artisan module:migration blog drop_users_table
+  ```
+
+Rollback, Reset and Refresh The Modules Migrations.
+```
+  php artisan module:migrate-rollback
+
+  php artisan module:migrate-reset
+
+  php artisan module:migrate-refresh
+```
+
+Rollback, Reset and Refresh The Migrations for the specified module.
+```
+  php artisan module:migrate-rollback blog
+
+  php artisan module:migrate-reset blog
+
+  php artisan module:migrate-refresh blog
+```
+  
+Create new seed for the specified module.
+
+  ```
+  php artisan module:seed-make users blog
+  ```
+  
+Migrate from the specified module.
+
+  ```
+  php artisan module:migrate blog
+  ```
+  
+Migrate from all modules.
+
+  ```
+  php artisan module:migrate
+  ```
+  
+Seed from the specified module.
+
+  ```
+  php artisan module:seed blog
+  ```
+  
+Seed from all modules.
+ 
+  ```
+  php artisan module:seed
+  ```
+
+Create new controller for the specified module.
+
+  ```
+  php artisan module:controller SiteController blog
+  ```
+
+Publish assets from the specified module to public directory.
+
+  ```
+  php artisan module:publish blog
+  ```
+
+Publish assets from all modules to public directory.
+
+  ```
+  php artisan module:publish
+  ```
+
+Create new model for the specified module.
+
+  ```
+  php artisan module:model User blog
+
+  php artisan module:model User blog --fillable="username,email,password"
+  ```
+
+Create new service provider for the specified module.
+
+  ```
+  php artisan module:provider MyServiceProvider blog
+  ```
+
+Publish migration for the specified module or for all modules.
+    This helpful when you want to rollback the migrations. You can also run `php artisan migrate` instead of `php artisan module:migrate` command for migrate the migrations.
+
+For the specified module.
+```
+php artisan module:publish-migration blog
+```
+
+For all modules.
+```
+php artisan module:publish-migration
+```
+
+Enable the specified module.
+
+```
+php artisan module:enable blog
+```
+
+Disable the specified module.
+
+```
+php artisan module:disable blog
+```
+
+Generate new filter class.
+```
+php artisan module:filter-make AuthFilter
+```
+
+Update dependencies for the specified module.
+```
+php artisan module:update ModuleName
+```
+
+Update dependencies for all modules.
+```
+php artisan module:update
 ```
