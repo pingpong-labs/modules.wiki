@@ -32,7 +32,7 @@ laravel-app/
 	bootstrap/
 	vendor/
 	Modules/
-	|-- Blog
+├── Blog
 	  |-- Assets/
 	  |-- Config/
 	  |-- Console/
