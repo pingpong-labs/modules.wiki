@@ -32,7 +32,7 @@ laravel-app/
 	bootstrap/
 	vendor/
 	Modules/
-    ├── Blog
+    ├── Blog/
 	    ├── Assets/
 	    ├── Config/
 	    ├── Console/
@@ -40,7 +40,7 @@ laravel-app/
 	        ├── Migrations/
 	        ├── Seeders/
 	    ├── Entities/
-	    ├── Http
+	    ├── Http/
 	        ├── Controllers/
 	        ├── Filters/
 	        ├── Requests/
