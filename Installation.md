@@ -43,7 +43,7 @@ php artisan config:publish pingpong/modules
 
 Laravel 5.
 ```
-php artisan publish:config pingpong/modules
+php artisan module:publish-config
 ```
 
 ### Autoloading
