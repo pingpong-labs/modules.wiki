@@ -1,6 +1,6 @@
 ### Welcome
 
-**pingpong/modules** is a laravel package which created to manage your large laravel app using `modules`. Modules is like a laravel package, it have some views, controller and others. This package is supported and tested in both Laravel 4 and Laravel 
+**pingpong/modules** is a laravel package which created to manage your large laravel app using `modules`. Modules is like a laravel package, it have some views, controller and others. This package is supported and tested in both Laravel 4 and Laravel 5.
 
 ### Issues
 
